@@ -1,0 +1,153 @@
+{
+  "brand": {
+    "name": "THE PARADISE INN",
+    "shortName": "PARADISE INN",
+    "tagline": "A Place to Escape. A Place to Belong.",
+    "location": "Patratu Valley, Jharkhand, India",
+    "description": "A peaceful retreat in the landscapes of Patratu Valley, shaped by warm hospitality, thoughtful comfort and a deep sense of place."
+  },
+  "logo": {
+    "wordmarkTop": "THE PARADISE",
+    "wordmarkBottom": "INN · PATRATU VALLEY",
+    "compactBottom": "INN",
+    "accentColor": "#B58A49",
+    "lightAccentColor": "#DCC394",
+    "motif": "mountain-star"
+  },
+  "navigation": [
+    { "label": "Home", "href": "#home" },
+    { "label": "About", "href": "#about" },
+    { "label": "Experiences", "href": "#experiences" },
+    { "label": "Rooms & Stay", "href": "#stay" },
+    { "label": "Dining", "href": "#dining" },
+    { "label": "Gallery", "href": "#gallery" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "eyebrow": "AN ESCAPE INTO SERENITY",
+    "heading": "Where luxury meets the beauty of nature.",
+    "description": "Discover a peaceful retreat in the enchanting landscapes of Patratu Valley, Jharkhand. Experience warm hospitality, beautiful surroundings and moments made to stay with you.",
+    "primaryAction": "Explore the Paradise",
+    "note": "A quieter corner of Jharkhand",
+    "details": ["Patratu Valley · Jharkhand", "Scenic winding roads", "Hills and reservoir"],
+    "image": {
+      "src": "/images/paradise-inn-hero-concept.jpg",
+      "alt": "A low-rise resort framed by the green hills of Patratu Valley at golden hour",
+      "placeholderLabel": "HERO_IMAGE_PLACEHOLDER",
+      "scene": "valley"
+    }
+  },
+  "about": {
+    "eyebrow": "A WARMER KIND OF ESCAPE",
+    "heading": "A destination beyond the ordinary.",
+    "body": "Some places invite you to slow down. The Paradise Inn is imagined as a place to relax, reconnect and experience the natural beauty of Jharkhand, with warm hospitality and the simple pleasures of a memorable stay.",
+    "highlights": ["Comfortable hospitality", "A relaxing atmosphere", "Beautiful natural surroundings", "Delicious food", "Memorable stays", "A peaceful change of pace"],
+    "linkLabel": "A little more about us",
+    "image": {
+      "src": "/images/patratu-valley-forest-road.png",
+      "alt": "Aerial view of a winding road surrounded by forest in Patratu Valley",
+      "placeholderLabel": "ABOUT_IMAGE_PLACEHOLDER",
+      "scene": "hills"
+    }
+  },
+  "destination": {
+    "eyebrow": "THE LANDSCAPE THAT STAYS WITH YOU",
+    "heading": "The beauty of Patratu Valley.",
+    "body": "Nestled amidst the landscapes of Jharkhand, Patratu Valley offers a refreshing escape into nature. Winding mountain roads, green hills and views of the reservoir make the journey itself part of the experience.",
+    "experiences": [
+      { "number": "01", "title": "The winding way", "description": "Take in the changing views along the scenic roads through the valley." },
+      { "number": "02", "title": "By the reservoir", "description": "Discover the open landscape around Patratu Dam and its reservoir." },
+      { "number": "03", "title": "A slower moment", "description": "Make room for photography, fresh air and unhurried time outdoors." }
+    ],
+    "images": [
+      { "src": "/images/patratu-valley-road.png", "alt": "A winding road through the green hills of Patratu Valley", "placeholderLabel": "VALLEY_VIEW_PLACEHOLDER", "scene": "valley", "caption": "The road through Patratu" },
+      { "src": "/images/patratu-valley-forest-road.png", "alt": "Forest and winding road in Patratu Valley", "placeholderLabel": "PATRATU_DAM_PLACEHOLDER", "scene": "reservoir", "caption": "A greener way through" }
+    ]
+  },
+  "rooms": {
+    "eyebrow": "ROOM TO REST, SPACE TO BREATHE",
+    "heading": "Your comfort, our priority.",
+    "description": "Explore sample room categories below. Replace these editable examples with the resort’s confirmed room names, descriptions, amenities and rates before publishing booking details.",
+    "currency": "INR",
+    "categories": [
+      { "name": "Deluxe Room", "description": "An editable sample category for a restful stay.", "amenities": [], "capacity": 2, "priceInr": null, "sample": true, "image": { "src": "", "alt": "Deluxe room photography to be added", "placeholderLabel": "ROOM_DELUXE_IMAGE_PLACEHOLDER", "scene": "room" } },
+      { "name": "Premium Room", "description": "An editable sample category for a little more room to unwind.", "amenities": [], "capacity": 2, "priceInr": null, "sample": true, "image": { "src": "", "alt": "Premium room photography to be added", "placeholderLabel": "ROOM_PREMIUM_IMAGE_PLACEHOLDER", "scene": "suite" } },
+      { "name": "Family Suite", "description": "An editable sample category for a stay together.", "amenities": [], "capacity": 4, "priceInr": null, "sample": true, "image": { "src": "", "alt": "Family suite photography to be added", "placeholderLabel": "ROOM_FAMILY_IMAGE_PLACEHOLDER", "scene": "room" } }
+    ]
+  },
+  "amenities": [],
+  "experiences": {
+    "eyebrow": "A PLACE TO FIND YOUR OWN PACE",
+    "heading": "Make the moments yours.",
+    "description": "From a change of scenery to time around the table, let the landscape set the pace for your getaway.",
+    "items": [
+      { "number": "I", "title": "A change of scenery", "description": "Let green hills and open valley views bring a little breathing room to the day.", "icon": "mountain" },
+      { "number": "II", "title": "Time around the table", "description": "Share good food and easy conversation, with dining details to be confirmed by the resort.", "icon": "dining" },
+      { "number": "III", "title": "Out into the valley", "description": "Follow the scenic roads and discover Patratu Valley at your own pace.", "icon": "road" },
+      { "number": "IV", "title": "A moment to remember", "description": "Make space for family time, celebrations and the little moments in between.", "icon": "star" }
+    ]
+  },
+  "dining": {
+    "eyebrow": "GATHER AROUND SOMETHING GOOD",
+    "heading": "An experience worth savoring.",
+    "description": "Delight in thoughtfully prepared dishes and warm hospitality at The Paradise Inn. Menu examples below are placeholders; confirm every dish and price with the resort before publishing.",
+    "featuredEyebrow": "SIGNATURE DISHES · SAMPLE CONCEPTS",
+    "featuredHeading": "A taste worth lingering over.",
+    "featuredNote": "These are editable menu ideas with concept images. Confirm actual dishes and prices with the resort before publishing.",
+    "categories": ["All", "Breakfast", "Starters", "Main Course", "Indian Cuisine", "Chinese Cuisine", "Beverages", "Desserts"],
+    "menu": [
+      { "name": "Chicken Dum Biryani", "description": "Sample menu idea — confirm recipe and serving details with the resort.", "category": "Indian Cuisine", "priceInr": null, "dietary": "nonVegetarian", "sample": true, "featured": true, "image": { "src": "/images/signature-chicken-biryani.jpg", "alt": "AI-generated concept photograph of chicken dum biryani", "placeholderLabel": "DISH_BIRYANI_CONCEPT", "scene": "dining" } },
+      { "name": "Paneer Tikka", "description": "Sample menu idea — confirm recipe and serving details with the resort.", "category": "Starters", "priceInr": null, "dietary": "vegetarian", "sample": true, "featured": true, "image": { "src": "/images/signature-paneer-tikka.jpg", "alt": "AI-generated concept photograph of paneer tikka", "placeholderLabel": "DISH_PANEER_CONCEPT", "scene": "dining" } },
+      { "name": "Saffron Kulfi", "description": "Sample menu idea — confirm recipe and serving details with the resort.", "category": "Desserts", "priceInr": null, "dietary": "vegetarian", "sample": true, "featured": true, "image": { "src": "/images/signature-saffron-kulfi.jpg", "alt": "AI-generated concept photograph of saffron kulfi", "placeholderLabel": "DISH_KULFI_CONCEPT", "scene": "dining" } },
+      { "name": "The house main", "description": "Sample menu item — add a confirmed main course and description.", "category": "Main Course", "priceInr": null, "dietary": "unconfirmed", "sample": true },
+      { "name": "A refreshing pour", "description": "Sample menu item — replace with a confirmed beverage.", "category": "Beverages", "priceInr": null, "dietary": "unconfirmed", "sample": true },
+      { "name": "A sweet ending", "description": "Sample menu item — replace with a confirmed dessert.", "category": "Desserts", "priceInr": null, "dietary": "unconfirmed", "sample": true }
+    ],
+    "image": { "src": "", "alt": "Dining photography to be added", "placeholderLabel": "DINING_IMAGE_PLACEHOLDER", "scene": "dining" }
+  },
+  "gallery": {
+    "eyebrow": "A SENSE OF PLACE",
+    "heading": "Moments worth remembering.",
+    "description": "A glimpse of the setting. Replace these artwork placeholders with your own resort photography at any time.",
+    "images": [
+      { "src": "", "alt": "The resort exterior photography to be added", "placeholderLabel": "GALLERY_EXTERIOR_PLACEHOLDER", "scene": "exterior", "caption": "A sense of arrival" },
+      { "src": "", "alt": "A room at The Paradise Inn photography to be added", "placeholderLabel": "GALLERY_ROOMS_PLACEHOLDER", "scene": "room", "caption": "A place to settle in" },
+      { "src": "", "alt": "Dining at The Paradise Inn photography to be added", "placeholderLabel": "GALLERY_DINING_PLACEHOLDER", "scene": "dining", "caption": "Around the table" },
+      { "src": "/images/patratu-valley-road.png", "alt": "Aerial view of the road through green Patratu Valley", "placeholderLabel": "GALLERY_NATURE_PLACEHOLDER", "scene": "valley", "caption": "The valley beyond" },
+      { "src": "/images/patratu-valley-forest-road.png", "alt": "Winding mountain road among the green hills of Patratu Valley", "placeholderLabel": "GALLERY_SURROUNDINGS_PLACEHOLDER", "scene": "reservoir", "caption": "A road into the hills" },
+      { "src": "", "alt": "A moment from a guest stay photography to be added", "placeholderLabel": "GALLERY_GUESTS_PLACEHOLDER", "scene": "moments", "caption": "Moments together" }
+    ]
+  },
+  "location": {
+    "eyebrow": "FIND YOUR WAY TO PARADISE",
+    "heading": "A little closer to nature.",
+    "address": "Add verified resort address here",
+    "latitude": null,
+    "longitude": null,
+    "googleMapsEmbedUrl": "",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Patratu+Valley%2C+Jharkhand",
+    "nearbyAttractions": ["Patratu Valley scenic viewpoints", "Patratu Dam and reservoir", "Scenic drives through the valley"]
+  },
+  "contact": {
+    "eyebrow": "LET’S PLAN YOUR GETAWAY",
+    "heading": "We would love to welcome you.",
+    "description": "Share a few details about the stay you have in mind. Our team will be in touch to help you plan.",
+    "reservationEyebrow": "RESERVATION ENQUIRY",
+    "reservationHeading": "Tell us about your stay.",
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "checkIn": "Add confirmed check-in time",
+    "checkOut": "Add confirmed check-out time"
+  },
+  "reservation": {
+    "endpointUrl": "",
+    "roomPreferences": ["No preference", "Deluxe Room", "Premium Room", "Family Suite"],
+    "note": "Enquiry only. A reservation is confirmed only after the resort contacts you directly."
+  },
+  "socialLinks": [],
+  "footer": {
+    "closingLine": "A Place to Escape. A Place to Belong.",
+    "copyright": "© The Paradise Inn. All rights reserved."
+  }
+}
